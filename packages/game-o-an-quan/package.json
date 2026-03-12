@@ -1,0 +1,19 @@
+{
+  "name": "@board-kit/game-o-an-quan",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/packages/game-o-an-quan/src/index.js",
+  "types": "dist/packages/game-o-an-quan/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'no lint configured for @board-kit/game-o-an-quan'"
+  },
+  "dependencies": {
+    "@board-kit/game-core": "workspace:*",
+    "@board-kit/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,20 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: board-kit-redis
+    ports:
+      - '46379:6379'
+  postgres:
+    image: postgres:16-alpine
+    container_name: board-kit-postgres
+    environment:
+      POSTGRES_USER: boardkit
+      POSTGRES_PASSWORD: boardkit
+      POSTGRES_DB: boardkit
+    ports:
+      - '45432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

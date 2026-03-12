@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@board-kit/shared": ["packages/shared/src/index.ts"],
+      "@board-kit/game-core": ["packages/game-core/src/index.ts"],
+      "@board-kit/game-o-an-quan": ["packages/game-o-an-quan/src/index.ts"],
+      "@board-kit/game-di-san-viet": ["packages/game-di-san-viet/src/index.ts"]
+    }
+  }
+}

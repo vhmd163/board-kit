@@ -1,0 +1,19 @@
+{
+  "name": "@board-kit/game-di-san-viet",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/packages/game-di-san-viet/src/index.js",
+  "types": "dist/packages/game-di-san-viet/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'no lint configured for @board-kit/game-di-san-viet'"
+  },
+  "dependencies": {
+    "@board-kit/game-core": "workspace:*",
+    "@board-kit/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
